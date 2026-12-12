@@ -11,8 +11,9 @@
 | 1 | **The Moon Waits for You** | 잠자리 동화: 잠드는 시간이 무섭지 않아요 | [book1](book1-the-moon-waits-for-you.md) |
 | 2 | **Momo's Big Feelings** | 감정 알기: 화나도, 슬퍼도, 무서워도 괜찮아요 | [book2](book2-momos-big-feelings.md) |
 | 3 | **Where Does Love Go?** | 분리 불안: 떨어져 있어도 사랑은 함께 있어요 | [book3](book3-where-does-love-go.md) |
+| 4 | **My Do!** | 자기주장: "내꼬!" 다 내 거, 다 내가 할래요 (옷 입기, 기저귀 싫어!) | [book4](book4-my-do.md) |
 
-- 주인공 모모와 곰인형 보보는 세 권 모두에 나와요. 그래서 시리즈로 묶어 팔기 좋아요.
+- 주인공 모모와 곰인형 보보는 모든 권에 나와요. 그래서 시리즈로 묶어 팔기 좋아요.
 - 주인공과 그림 설정은 [캐릭터 시트](character-sheet.md)에 정리했어요.
 
 ## 원고 형식
